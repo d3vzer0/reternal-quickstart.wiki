@@ -6,7 +6,7 @@ This guide will go through the basic installation components with the use of Ans
   - Ansible
 
 ## 0. Ansible configuration files
-Ansible works with the principles of roles that define what, when how applications should be deployed and inventories that define your infrastructure and host-based settings. The quickstart repo contains the following directory structure:
+Ansible works with the principles of roles that define what, when how applications should be deployed and inventories that define your infrastructure and host-based settings. The quickstart repo contains the following directory structure that requires some manual changes based on your own infrastructure:
 
 ```
 inventories/
@@ -18,6 +18,10 @@ inventories/
       <group|all>.yml (variables that apply to all hosts)
       <group|reternal>.yml (variables that apply to hosts in the reternal group)
 ```
+
+If the default settings present in the host_vars and group_vars directories are suitable for your environment, the only file that has to be changed is the rtn-dev-01 host config file present in the inventories/development/host_vars directory. Change the following line to match with your target destination IP:
+
+```ansible_host: &mgt_addr 192.168.90.243```
 
 
 ## Getting started
