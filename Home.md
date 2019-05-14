@@ -31,6 +31,23 @@ Press the hammer button on the left to issue a task to start compiling the paylo
 
 ![payload_done](https://user-images.githubusercontent.com/34250156/55690733-75087b00-5995-11e9-95fc-3721cb6dd156.png)
 
+## C. Play Campaign
+When you finished configuring a campaign to be executed, press the Play Scenario button (C) at the top menu bar and select a date/time and name for your scenario.
+
+<img width="613" alt="run" src="https://user-images.githubusercontent.com/34250156/57739399-c0f4c100-76b3-11e9-9b25-92abe7c95793.png">
+
+## E. Save Campaign
+When you would like to save your configured campaign for next time, press the Save Scenario button (E) at the top menu bar and provide a name for your campaign.
+
+<img width="509" alt="save" src="https://user-images.githubusercontent.com/34250156/57739486-07e2b680-76b4-11e9-9eb4-8ab9f3cfcdd6.png">
+
+## D. Startup Task
+You can also decide to execute a configured campaign directly when an agent is seen for the first time. Select the Startup Scenarios button (D) at the top menu bar to order execution when an agent boots up (depending on the platform).
+
+<img width="495" alt="s_startup" src="https://user-images.githubusercontent.com/34250156/57739513-2c3e9300-76b4-11e9-857a-5529ac28d9e4.png">
+
+
+
 ## A. ATTCK Navigator
 Reternal includes an embedded and modified version of the ATTCK Navigator. Using your authentication token the navigator can dynamically request the tasks status of active agents. This provides a direct overview of all techniques being performed by agents. Techniques in process are coloured yellow and the metadata contains the hostnames of each agent executing the technique.
 
