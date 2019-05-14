@@ -1,3 +1,20 @@
+## Agent Overview
+The main page displays all of the registered agents. By selecting the agent you'll be able to interact with the agent and schedule tasks. The full beacon history and task-status is also available for auditability.
+
+<img width="1412" alt="agents" src="https://user-images.githubusercontent.com/34250156/57738616-79206a80-76b0-11e9-989b-62014f991ef0.png">
+
+### History
+The History page displays all of the agent's check-in times and dates.
+<img width="1393" alt="history" src="https://user-images.githubusercontent.com/34250156/57738663-b84ebb80-76b0-11e9-97b8-fd399da1f10e.png">
+
+### Tasks
+The tasks page displays all of the executed tasks and to-be executed tasks.
+<img width="1404" alt="state" src="https://user-images.githubusercontent.com/34250156/57738732-fc41c080-76b0-11e9-82ba-ffdf58fdb6cc.png">
+
+<img width="1420" alt="images" src="https://user-images.githubusercontent.com/34250156/57738739-02d03800-76b1-11e9-8d6c-343b14c48d48.png">
+
+
+
 ## Payload Creation
 When starting Reternal for the first time no Go payloads have been compiled yet. Visiting the /payloads page will display different payload types with the message that the download is not available.
 
