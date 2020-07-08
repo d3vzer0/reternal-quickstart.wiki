@@ -19,3 +19,19 @@ AzureAD's free tier includes all of the functionality required to get started us
 ![](https://user-images.githubusercontent.com/34250156/86946867-4acedb80-c14b-11ea-8781-e73f2ee18af3.png)
 5. After the app has been created you should be redirect to the app overview page. Copy the 'Application client ID' and the 'Directory Tenant ID'. These values will be used for the UI and can be considered public.
 ![](https://user-images.githubusercontent.com/34250156/86947331-ee1ff080-c14b-11ea-99b9-c5630340cd15.png)
+
+## Modifying the UI config
+Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path (still busy with creating a custom entrypoint that does this based on env).
+`
+{
+  "backend": "http://<ip_and_port_of_backend>/api/v1",
+  "oauth2": {
+    "authority": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/",
+    "url_auth": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/authorize",
+    "client_id": "<your_client_id_here>",
+    "redirect_uri": "http://<your_frontend_ip_or_domain_here>/login",
+    "response_type": "code",
+    "scope": "openid profile email"
+  }
+}
+`
