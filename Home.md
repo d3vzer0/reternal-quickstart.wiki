@@ -1,60 +1,21 @@
-## Agent Overview
-The main page displays all of the registered agents. By selecting the agent you'll be able to interact with the agent and schedule tasks. The screenshot below displays all of the components with alphabetical identifiers. The following chapters will describe what each individual component does.
+# Getting started
 
-<img width="1674" alt="all" src="https://user-images.githubusercontent.com/34250156/57739192-d5848980-76b2-11e9-8c21-6e8b8a491f7a.png">
+## Pre-Requirements
+### Active OpenID Connect/OAUTH2 Provider
+Reternal does not contain a built-in user management but rather relies on OpenID Connect via existing identity providers whom are much better at implementing secure IAM. There are a few free options that you can use to get started, these are:
 
+1. Azure (AD)
+2. Okta Dev/Preview
+3. Auth0
 
-### Q. History
-The History page displays all of the agent's check-in times and dates.
-<img width="1393" alt="history" src="https://user-images.githubusercontent.com/34250156/57738663-b84ebb80-76b0-11e9-97b8-fd399da1f10e.png">
+AzureAD's free tier includes all of the functionality required to get started using OpenID connect without any external dependencies. An example on how to configure Azure AD and register your app can be found @ https://developer.sitevision.se/archives/tips-and-tricks/tips-and-tricks/2019-10-08-using-openid-connect-with-microsoft-azure-ad.
 
-### R. Tasks
-The tasks page displays all of the executed tasks and to-be executed tasks.
-<img width="1404" alt="state" src="https://user-images.githubusercontent.com/34250156/57738732-fc41c080-76b0-11e9-82ba-ffdf58fdb6cc.png">
-
-<img width="1420" alt="images" src="https://user-images.githubusercontent.com/34250156/57738739-02d03800-76b1-11e9-8d6c-343b14c48d48.png">
-
-## B. Terminal
-Reternal includes a semi-interactive terminal to quickly schedule commands on a Host. Before being able to use the terminal, select the applicable agents on the main page. The Active Agent selection (F) will allow you to quickly swap between available agents when using the terminal.
-
-<img width="1175" alt="Screenshot 2019-05-15 at 01 46 46" src="https://user-images.githubusercontent.com/34250156/57739298-5479c200-76b3-11e9-97c7-5175d7b7b1db.png">
-
-
-
-## L. Payload Creation
-When starting Reternal for the first time no Go payloads have been compiled yet. Visiting the /payloads page will display different payload types with the message that the download is not available.
-
-![payload](https://user-images.githubusercontent.com/34250156/55690451-33c29c00-5992-11e9-9fc3-3229c119a23e.jpg)
-
-Press the hammer button on the left to issue a task to start compiling the payloads. The UI will automatically update the progress bar when an agent has finished compiling. The download buttons will be available when completed. Don't worry, it may take a while for compilation the first time (+- 1 minute).
-
-
-![payload_done](https://user-images.githubusercontent.com/34250156/55690733-75087b00-5995-11e9-95fc-3721cb6dd156.png)
-
-## C. Play Campaign
-When you finished configuring a campaign to be executed, press the Play Scenario button (C) at the top menu bar and select a date/time and name for your scenario.
-
-<img width="613" alt="run" src="https://user-images.githubusercontent.com/34250156/57739399-c0f4c100-76b3-11e9-9b25-92abe7c95793.png">
-
-## E. Save Campaign
-When you would like to save your configured campaign for next time, press the Save Scenario button (E) at the top menu bar and provide a name for your campaign.
-
-<img width="509" alt="save" src="https://user-images.githubusercontent.com/34250156/57739486-07e2b680-76b4-11e9-9eb4-8ab9f3cfcdd6.png">
-
-## D. Startup Task
-You can also decide to execute a configured campaign directly when an agent is seen for the first time. Select the Startup Scenarios button (D) at the top menu bar to order execution when an agent boots up (depending on the platform).
-
-<img width="495" alt="s_startup" src="https://user-images.githubusercontent.com/34250156/57739513-2c3e9300-76b4-11e9-857a-5529ac28d9e4.png">
-
-
-
-## A. ATTCK Navigator
-Reternal includes an embedded and modified version of the ATTCK Navigator. Using your authentication token the navigator can dynamically request the tasks status of active agents. This provides a direct overview of all techniques being performed by agents. Techniques in process are coloured yellow and the metadata contains the hostnames of each agent executing the technique.
-
-![navigator](https://user-images.githubusercontent.com/34250156/55690414-a0896680-5991-11e9-9ca4-06ddd622f6bf.jpg)
-
-
-## I. Actor Mapping
-During installation the MITRE ATTCK matrix will be downloaded and imported. When you create your own mapped technique (reternal-mitre repository) the relationship between actors and MITRE techniques will be visible from the actor page. This overview allows you to directly view what techniques are often used by actors and directly add them to your command recipe.
-
-<img width="1226" alt="actor_mapping" src="https://user-images.githubusercontent.com/34250156/56099791-c5418900-5f11-11e9-8bf9-889765a4d8a9.png">
+1. Login to Azure @ https://portal.azure.com
+2. Search for Azure Active Directory at the top search bar and select the correct app
+![](https://user-images.githubusercontent.com/34250156/86946716-15c28900-c14b-11ea-988c-a1d920cc69dd.png)
+3. Inside the Azure Active Directory page, look for the 'App Registrations' button on the left navigation menu
+![](https://user-images.githubusercontent.com/34250156/86946767-283cc280-c14b-11ea-913d-7660dbd99a9a.png)
+4. Fill in the required fields matching your environment. Make sure to select the 'Single-page Application (SPA)' option at the Redirect URI. The URI itself should always point to the login page @ http(s)://<your_ip_or_domain>/login.
+![](https://user-images.githubusercontent.com/34250156/86946867-4acedb80-c14b-11ea-8781-e73f2ee18af3.png)
+5. After the app has been created you should be redirect to the app overview page. Copy the 'Application client ID' and the 'Directory Tenant ID'. These values will be used for the UI and can be considered public.
+![](https://user-images.githubusercontent.com/34250156/86947331-ee1ff080-c14b-11ea-99b9-c5630340cd15.png)
