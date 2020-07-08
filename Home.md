@@ -26,9 +26,7 @@ Using the previously created Azure app the UI's config will have to be modified.
 ```
 {
   "backend": "http://<ip_and_port_of_backend>/api/v1",
-
   "oauth2": {
-
     "authority": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/",
     "url_auth": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/authorize",
     "client_id": "<your_client_id_here>",
