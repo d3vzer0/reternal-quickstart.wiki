@@ -23,7 +23,7 @@ AzureAD's free tier includes all of the functionality required to get started us
 ## Modifying the UI config
 Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path (still busy with creating a custom entrypoint that does this based on env).
 
-`
+```
 {
   "backend": "http://<ip_and_port_of_backend>/api/v1",
 
@@ -37,4 +37,4 @@ Using the previously created Azure app the UI's config will have to be modified.
     "scope": "openid profile email"
   }
 }
-`
+```
