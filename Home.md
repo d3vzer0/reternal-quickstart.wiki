@@ -15,20 +15,16 @@ Reternal does not contain a built-in user management but rather relies on OpenID
 ![](https://user-images.githubusercontent.com/34250156/86947331-ee1ff080-c14b-11ea-99b9-c5630340cd15.png)
 
 ### Modifying the UI config
-Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path at /usr/share/nginx/html/statics/config.json (still busy with creating a custom entrypoint that does this based on env).
+Using the previously created Azure app we can modify the .env.example file to match our configuration:
 
 ```
-{
-  "backend": "http://<ip_and_port_of_backend>/api/v1",
-  "oauth2": {
-    "authority": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/",
-    "url_auth": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/authorize",
-    "client_id": "<your_client_id_here>",
-    "redirect_uri": "http://<your_frontend_ip_or_domain_here>/login",
-    "response_type": "code",
-    "scope": "openid profile email"
-  }
-}
+# UI / Oauth config
+RT_API_BASE_URL=http://localhost:5000/api/v1
+RT_OAUTH_AUTHORITY_URL=https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/
+RT_OAUTH_AUTHORIZE_URL=https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/authorize
+RT_OAUTH_CLIENT_ID=your_client_id_here
+RT_OAUTH_REDIRECT_URL=http://localhost/login
 ```
+
 ### Modifying the Backend Config
 TODO, this requires you to create an app secret to validate the access token
