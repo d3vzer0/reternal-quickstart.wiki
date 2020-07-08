@@ -1,7 +1,7 @@
 # Getting started
 
 ## Pre-Requirements
-### Active OpenID Connect/OAUTH2 Provider
+### OpenID Connect/OAUTH2 Provider
 Reternal does not contain a built-in user management but rather relies on OpenID Connect via existing identity providers whom are much better at implementing secure IAM. There are a few free options that you can use to get started, these are:
 
 1. Azure (AD)
@@ -20,8 +20,8 @@ AzureAD's free tier includes all of the functionality required to get started us
 5. After the app has been created you should be redirect to the app overview page. Copy the 'Application client ID' and the 'Directory Tenant ID'. These values will be used for the UI and can be considered public.
 ![](https://user-images.githubusercontent.com/34250156/86947331-ee1ff080-c14b-11ea-99b9-c5630340cd15.png)
 
-## Modifying the UI config
-Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path (still busy with creating a custom entrypoint that does this based on env).
+### Modifying the UI config
+Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path at /usr/share/nginx/html/statics/config.json (still busy with creating a custom entrypoint that does this based on env).
 
 ```
 {
