@@ -8,7 +8,7 @@ Reternal does not contain a built-in user management but rather relies on OpenID
 2. Okta Dev/Preview
 3. Auth0
 
-AzureAD's free tier includes all of the functionality required to get started using OpenID connect without any external dependencies. An example on how to configure Azure AD and register your app can be found @ https://developer.sitevision.se/archives/tips-and-tricks/tips-and-tricks/2019-10-08-using-openid-connect-with-microsoft-azure-ad.
+AzureAD's free tier includes all of the functionality required to get started using OpenID connect without any external dependencies.
 
 1. Login to Azure @ https://portal.azure.com
 2. Search for Azure Active Directory at the top search bar and select the correct app
