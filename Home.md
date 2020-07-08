@@ -30,3 +30,5 @@ Using the previously created Azure app the UI's config will have to be modified.
   }
 }
 ```
+### Modifying the Backend Config
+TODO, this requires you to create an app secret to validate the access token
