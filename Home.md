@@ -2,13 +2,7 @@
 
 ## Pre-Requirements
 ### OpenID Connect/OAUTH2 Provider
-Reternal does not contain a built-in user management but rather relies on OpenID Connect via existing identity providers whom are much better at implementing secure IAM. There are a few free options that you can use to get started, these are:
-
-1. Azure (AD)
-2. Okta Dev/Preview
-3. Auth0
-
-AzureAD's free tier includes all of the functionality required to get started using OpenID connect without any external dependencies.
+Reternal does not contain a built-in user management but rather relies on OpenID Connect via existing identity providers whom are much better at implementing secure IAM. There are a few free options that you can use to get started, the example below uses the free tier of Microsoft Azure using Azure Active Directory (providers as Okta or Auth0 will also work).
 
 1. Login to Azure @ https://portal.azure.com
 2. Search for Azure Active Directory at the top search bar and select the correct app
