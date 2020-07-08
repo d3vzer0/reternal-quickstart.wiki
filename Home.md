@@ -22,10 +22,13 @@ AzureAD's free tier includes all of the functionality required to get started us
 
 ## Modifying the UI config
 Using the previously created Azure app the UI's config will have to be modified. Use the docker-compose to mount config.json (example below) to the correct path (still busy with creating a custom entrypoint that does this based on env).
+
 `
 {
   "backend": "http://<ip_and_port_of_backend>/api/v1",
+
   "oauth2": {
+
     "authority": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/",
     "url_auth": "https://login.microsoftonline.com/<your_tenant_id_here>/v2.0/authorize",
     "client_id": "<your_client_id_here>",
