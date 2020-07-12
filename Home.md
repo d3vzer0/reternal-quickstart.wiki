@@ -1,5 +1,5 @@
 # Introduction
-Even though the project is still in development and some important features are missing, you can try experimenting locally using the latest development images which are automatically pushed to docker hub (tagged as $COMMIT-dev and dev). Using the Ansible playbooks file you'll be able to run the full environment which only listens/runs on localhost. Follow the below steps to get the stack running.
+Even though the project is still in development and some important features are missing, you can try experimenting locally using the latest development images which are automatically pushed to docker hub. Using the Ansible playbooks you'll be able to run the full environment locally or on a remote machine. Follow the below steps to get the stack running.
 
 ## 1. Pre-requirements
 Clone the quickstart repo to your system: 
