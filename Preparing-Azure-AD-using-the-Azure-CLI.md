@@ -1,10 +1,17 @@
-# Configure Azure AD using Terraform
+# Introduction
 
-1. Install the azure-cli and terraform
+
+1. Install the azure-cli using brew
 
 ```
-brew update && brew install azure-cli terraform
+# For OSX Users
+# other platforms see https://docs.microsoft.com/nl-nl/cli/azure/install-azure-cli?view=azure-cli-latest
+
+brew update && brew install azure-cli
+
 ```
+
+
 
 2. Login to your (personal) Azure tenant. Executing the below cli command should open a new browser window to pick the apropriate Azure/Microsoft account.
 
