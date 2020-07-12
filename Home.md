@@ -8,5 +8,6 @@ Even though the project is still in development and some important features are 
 
 ## 2. Running the environment
 [1. Configuring authentication and authorization](https://github.com/d3vzer0/reternal-quickstart/wiki/1.-Configuring-authentication-and-authorization)
+[2. Deploying reternal](https://github.com/d3vzer0/reternal-quickstart/wiki/2.-Install---Configuration-Guide)
 
 ... todo
