@@ -7,6 +7,7 @@ Even though the project is still in development and some important features are 
 
 ## 2. Running the environment
 [1. Preparing OAUTH2/OpenID Connect](https://github.com/d3vzer0/reternal-quickstart/wiki/1.-Configuring-authentication-and-authorization)
+
 [2. Deploying and Configuring Reternal](https://github.com/d3vzer0/reternal-quickstart/wiki/2.-Install---Configuration-Guide)
 
 ... todo
