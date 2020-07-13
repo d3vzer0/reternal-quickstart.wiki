@@ -16,5 +16,3 @@ pip3 install ansible==2.7.8
 [1. Preparing OAUTH2/OpenID Connect](https://github.com/d3vzer0/reternal-quickstart/wiki/1.-Configuring-authentication-and-authorization)
 
 [2. Deploying and Configuring Reternal](https://github.com/d3vzer0/reternal-quickstart/wiki/2.-Install---Configuration-Guide)
-
-... todo
